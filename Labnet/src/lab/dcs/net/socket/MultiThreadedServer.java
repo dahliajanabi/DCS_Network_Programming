@@ -1,4 +1,4 @@
-package lab.scd.net.socket;
+package lab.dcs.net.socket;
 
 import java.io.*;
 import java.net.*;

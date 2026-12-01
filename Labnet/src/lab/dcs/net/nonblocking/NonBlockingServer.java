@@ -1,4 +1,4 @@
-package lab.scd.net.nonblocking;
+package lab.dcs.net.nonblocking;
 
 import java.io.*;
 import java.nio.*;

@@ -1,4 +1,4 @@
-package lab.scd.net.url_http;
+package lab.dcs.net.url_http;
 
 import java.net.*;
 import java.io.*;

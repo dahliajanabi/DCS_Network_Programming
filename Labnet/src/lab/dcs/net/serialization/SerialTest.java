@@ -1,4 +1,4 @@
-package lab.scd.net.serialization;
+package lab.dcs.net.serialization;
 
 import java.io.*;
 import java.net.*;
